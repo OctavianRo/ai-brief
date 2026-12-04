@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "c2b076fcd4c63414c92aa96c",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "published": "2026-12-04T13:57:34+00:00",
+      "topic": "Products & tools",
+      "summary": "DoorDash has revealed a\ndata breach\nthat exposed the address and contact information of its users after being hit by a cyberattack in November. According to\nthe notice released by DoorDash\n, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted."
+    },
+    {
+      "id": "5be1d72e7c0eb145ee075fc6",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T13:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+    },
+    {
+      "id": "48f4bde22a126992ec901ddc",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "The Verge",
+      "published": "2026-12-04T12:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\nAI-generated video isn't real."
+    },
+    {
       "id": "1d455940003fd12010d445de",
       "title": "Silicon Valley, is this your king?",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-09T17:36:08+00:00",
       "topic": "Hardware",
       "summary": "Alice Huang - no relation to Jensen - is a former TV reporter. That was before she became\n\"an executive\" at Megaspeed,\nwhich bought $4.8 billion of hard-to-get Nvidia chips, starting around the time she was being photographed with Jensen in a Taipei bar in 2024."
-    },
-    {
-      "id": "847f70281bec59e822d798f6",
-      "title": "Nancy Pelosi’s replacement is ready to regulate AI",
-      "url": "https://www.technologyreview.com/2026/11/09/1148182/nancy-pelosis-replacement-is-ready-to-regulate-ai/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-09T17:05:43+00:00",
-      "topic": "Policy & safety",
-      "summary": "As a California state senator, Scott Wiener authored legislation aimed at curbing the risks of advanced AI. Now, after winning a tight congressional race for former Speaker of the House Nancy Pelosi’s open San Francisco seat, he could play a key role in setting federal AI policy."
-    },
-    {
-      "id": "2f05eab281f5e9f67b4e049d",
-      "title": "Anthropic joins AI’s natural gas frenzy, buys $3.4B worth of turbines",
-      "url": "https://techcrunch.com/2026/11/09/anthropic-joins-ais-natural-gas-frenzy-buys-3-4b-worth-of-turbines/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T16:56:54+00:00",
-      "topic": "Business",
-      "summary": "Anthropic bought billions of dollars' worth of natural gas turbines in a deal that could give it buyer's remorse."
-    },
-    {
-      "id": "4d2c1dac08712af8587b0117",
-      "title": "Medium’s new TK app brings AI assistance directly into the writing process",
-      "url": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T16:12:28+00:00",
-      "topic": "Products & tools",
-      "summary": "Medium's new writing app embraces AI-assisted writing, despite growing controversy over the technology's role in publishing."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-04T07:17:22.865227+00:00",
+      "checked": "2026-12-04T19:35:30.509226+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-04T07:17:22.865227+00:00",
+      "checked": "2026-12-04T19:35:30.509226+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-04T07:17:22.865227+00:00",
+      "checked": "2026-12-04T19:35:30.509226+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-04T07:17:22.865227+00:00"
+  "updated": "2026-12-04T19:35:30.509226+00:00"
 }
