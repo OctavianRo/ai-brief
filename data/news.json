@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "8070e13f8298167de8bf94c6",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T00:14:47+00:00",
+      "topic": "Business",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+    },
+    {
+      "id": "01d91e532b58ddf318b4485a",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "source": "TechCrunch",
+      "published": "2026-12-04T21:02:42+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+    },
+    {
       "id": "c2b076fcd4c63414c92aa96c",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-09T18:09:52+00:00",
       "topic": "Hardware",
       "summary": "Jensen Huang’s alleged affair with a suspected Chinese spy threatens to complicate Nvidia’s lobbying efforts to loosen U.S. chip export restrictions and maintain access to China’s lucrative AI market."
-    },
-    {
-      "id": "cf2829ad74c8e9e2273e5fdb",
-      "title": "Instagram’s Effect Builder makes new filters from AI prompts",
-      "url": "https://www.theverge.com/tech/1030061/instagram-ai-effect-builder-filters",
-      "source": "The Verge",
-      "published": "2026-11-09T18:07:23+00:00",
-      "topic": "Products & tools",
-      "summary": "After expanding its\nEdits app to macOS\nlast week, Instagram's next move is launching this\nEffect Builder\nthat generates custom filters for your Stories posts with AI. Available now for US residents who are over 18, it has a prompt box for describing your filter idea to the chatbot, with an option to attach style reference images."
-    },
-    {
-      "id": "3a3ea27b30526f5b6846e82b",
-      "title": "The future of AI hinges on… Jensen Huang’s sex life?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029990/jensen-huang-the-spy-who-loved-me",
-      "source": "The Verge",
-      "published": "2026-11-09T17:36:08+00:00",
-      "topic": "Hardware",
-      "summary": "Alice Huang - no relation to Jensen - is a former TV reporter. That was before she became\n\"an executive\" at Megaspeed,\nwhich bought $4.8 billion of hard-to-get Nvidia chips, starting around the time she was being photographed with Jensen in a Taipei bar in 2024."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-04T19:35:30.509226+00:00",
+      "checked": "2026-12-05T04:03:18.299621+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-04T19:35:30.509226+00:00",
+      "checked": "2026-12-05T04:03:18.299621+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-04T19:35:30.509226+00:00",
+      "checked": "2026-12-05T04:03:18.299621+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-04T19:35:30.509226+00:00"
+  "updated": "2026-12-05T04:03:18.299621+00:00"
 }
