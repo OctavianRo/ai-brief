@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "9f4c5b3a363371b36cb78aff",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "published": "2026-12-05T15:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "We have a fun episode of\nDecoder\ntoday — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world."
+    },
+    {
       "id": "8070e13f8298167de8bf94c6",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-09T19:00:00+00:00",
       "topic": "Models & research",
       "summary": "Anthropic\nis announcing\ntwo new models today: Claude Fable 5.2 and Claude Mythos 5.2, which it says are designed to take on \"daunting\" technical challenges. The company claims the new models show improvements in coding, reasoning, and vision, and can generate outputs faster than the 5.1 versions of the Fable and Mythos models."
-    },
-    {
-      "id": "e5d7409756abf44b4d0aa8fa",
-      "title": "Jensen Huang’s affair with alleged Chinese spy puts Nvidia’s China ambitions under scrutiny",
-      "url": "https://techcrunch.com/2026/11/09/jensen-huangs-affair-with-alleged-chinese-spy-puts-nvidias-china-ambitions-under-scrutiny/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T18:09:52+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang’s alleged affair with a suspected Chinese spy threatens to complicate Nvidia’s lobbying efforts to loosen U.S. chip export restrictions and maintain access to China’s lucrative AI market."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-05T04:03:18.299621+00:00",
+      "checked": "2026-12-05T16:05:25.734277+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-05T04:03:18.299621+00:00",
+      "checked": "2026-12-05T16:05:25.734277+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-05T04:03:18.299621+00:00",
+      "checked": "2026-12-05T16:05:25.734277+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-05T04:03:18.299621+00:00"
+  "updated": "2026-12-05T16:05:25.734277+00:00"
 }
