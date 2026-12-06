@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "30dcb36e482c6904992c35d6",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T20:22:40+00:00",
+      "topic": "Models & research",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+    },
+    {
+      "id": "5eba77a44ffc04eb19c81b57",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published": "2026-12-05T19:49:32+00:00",
+      "topic": "Policy & safety",
+      "summary": "OpenAI and Anthropic released a\njoint statement\nsaying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems."
+    },
+    {
+      "id": "5b5935909a68680576d4b613",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "published": "2026-12-05T18:51:03+00:00",
+      "topic": "AI overview",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+    },
+    {
       "id": "9f4c5b3a363371b36cb78aff",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-09T19:35:33+00:00",
       "topic": "Hardware",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
-    },
-    {
-      "id": "58580c03fbdd255285474491",
-      "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-      "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T19:24:51+00:00",
-      "topic": "Models & research",
-      "summary": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users."
-    },
-    {
-      "id": "5ef93d9981a0db1c3c84437a",
-      "title": "Apple’s $50 Intelligence Usage Packs extend access to some AI features",
-      "url": "https://www.theverge.com/tech/1030084/apple-intelligence-usage-packs-ai-features-creator-studio-logic-pro",
-      "source": "The Verge",
-      "published": "2026-11-09T19:09:58+00:00",
-      "topic": "Products & tools",
-      "summary": "After publishing a\nsupport article in early September outlining usage limits\nfor some Apple Intelligence features, the company has updated Logic Pro with an option to \"Buy More Usage\" for a one-time purchase price of $49.99, as\nspotted by\n9to5Mac\n. It has a built-in AI assistant to do things like \"start a new song, set up a vocal track from a single prompt,…"
-    },
-    {
-      "id": "ea9e2270122931419f9b2e1c",
-      "title": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2",
-      "source": "The Verge",
-      "published": "2026-11-09T19:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Anthropic\nis announcing\ntwo new models today: Claude Fable 5.2 and Claude Mythos 5.2, which it says are designed to take on \"daunting\" technical challenges. The company claims the new models show improvements in coding, reasoning, and vision, and can generate outputs faster than the 5.1 versions of the Fable and Mythos models."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-05T16:05:25.734277+00:00",
+      "checked": "2026-12-06T00:45:31.089281+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-05T16:05:25.734277+00:00",
+      "checked": "2026-12-06T00:45:31.089281+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-05T16:05:25.734277+00:00",
+      "checked": "2026-12-06T00:45:31.089281+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-05T16:05:25.734277+00:00"
+  "updated": "2026-12-06T00:45:31.089281+00:00"
 }
