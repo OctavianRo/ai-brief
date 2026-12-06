@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "2a85c7e34ed3dd7f116b953c",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T21:42:49+00:00",
+      "topic": "Business",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "id": "2d5f451276cd678ec71e54f8",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge",
+      "published": "2026-12-06T19:11:59+00:00",
+      "topic": "Products & tools",
+      "summary": "We know Apple is\nracing\nto turn Siri into a fully\nagentic AI\nchatbot and is working to integrate it with third-party services. There had been speculation that those\nthird-party extensions\ncould get their own section of the App Store."
+    },
+    {
+      "id": "91ae6dc2d53c57a88fdd551b",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch",
+      "published": "2026-12-06T16:32:36+00:00",
+      "topic": "Products & tools",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "id": "37a15557d782a08091a41497",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge",
+      "published": "2026-12-06T16:21:15+00:00",
+      "topic": "Products & tools",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including\nTidal\nand\nDeezer\nhave taken steps to remove most fully AI-generated music from their royalty pools."
+    },
+    {
       "id": "30dcb36e482c6904992c35d6",
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-09T23:51:58+00:00",
       "topic": "Hardware",
       "summary": "It's difficult to overstate Nvidia's power in today's AI landscape. The company's chips are the bedrock upon which advanced AI technology in the US is being built, and demand has consistently outpaced supply for years."
-    },
-    {
-      "id": "38ea5b66d259522356b1fd73",
-      "title": "Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "source": "The Verge",
-      "published": "2026-11-09T23:07:59+00:00",
-      "topic": "Hardware",
-      "summary": "The leather-jacketed CEO of Nvidia, Jensen Huang, has acknowledged an affair with Megaspeed exec Alice Huang, spurring an investigation by his company and intense discussions worldwide. Recent reporting noted that since last year, US intelligence reports had identified Alice Huang (no relation) as not only the exec for an AI compute company renting access…"
-    },
-    {
-      "id": "79ac4b66951afb869c2b51ef",
-      "title": "The global pledge to use AI for climate good is a cruel joke",
-      "url": "https://www.theverge.com/science/1030252/ai-data-center-climate-pledge-united-nations-cop31",
-      "source": "The Verge",
-      "published": "2026-11-09T21:13:16+00:00",
-      "topic": "AI overview",
-      "summary": "At this point, reading through the latest splashy pledge to use AI for the good of the environment feels like downing a nonalcoholic beer. Admittedly, I'm suspicious from the onset."
-    },
-    {
-      "id": "fc6d536179e6162c05e00b35",
-      "title": "Jensen Huang pulls out of ElevenLabs Summit amid Nvidia controversy",
-      "url": "https://techcrunch.com/2026/11/09/jensen-huang-pulls-out-of-elevenlabs-summit-amid-nvidia-controversy/",
-      "source": "TechCrunch",
-      "published": "2026-11-09T20:09:06+00:00",
-      "topic": "Hardware",
-      "summary": "The Nvidia CEO also pulled out of an Anthropic event earlier."
-    },
-    {
-      "id": "a0dbf5e97194380291567d53",
-      "title": "The backlash about data centers might really just be about electricity",
-      "url": "https://www.technologyreview.com/2026/11/09/1148194/the-backlash-about-data-centers-might-really-just-be-about-electricity/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-09T19:35:33+00:00",
-      "topic": "Hardware",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,\nsign up here\n."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-06T11:22:07.168789+00:00",
+      "checked": "2026-12-06T22:14:42.423195+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-06T11:22:07.168789+00:00",
+      "checked": "2026-12-06T22:14:42.423195+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-06T11:22:07.168789+00:00",
+      "checked": "2026-12-06T22:14:42.423195+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-06T11:22:07.168789+00:00"
+  "updated": "2026-12-06T22:14:42.423195+00:00"
 }
