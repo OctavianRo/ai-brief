@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "eefcbb09ee96e493053f5c63",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "published": "2026-12-08T23:06:51+00:00",
+      "topic": "Products & tools",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models."
+    },
+    {
       "id": "d52ecee2b6c8055ac266c737",
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
@@ -119,12 +128,12 @@
     },
     {
       "id": "8a866b97ebd47b059b1327c4",
-      "title": "Roblox brings its AI game creation tool Build to the US",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
       "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
       "source": "TechCrunch",
       "published": "2026-12-08T15:41:08+00:00",
       "topic": "Products & tools",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games."
+      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games."
     },
     {
       "id": "846bd283e62fe1d96591c794",
@@ -137,7 +146,7 @@
     },
     {
       "id": "50454235b460d28e9f32effd",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "title": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
       "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "source": "TechCrunch",
       "published": "2026-12-08T14:00:00+00:00",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-10T20:52:13+00:00",
       "topic": "Policy & safety",
       "summary": "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety practices, and report critical incidents or face fines."
-    },
-    {
-      "id": "fc8637108efa1d8182340393",
-      "title": "All 7 Anthropic founders will each cash out about $250M in IPO",
-      "url": "https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/",
-      "source": "TechCrunch",
-      "published": "2026-11-10T19:57:52+00:00",
-      "topic": "AI overview",
-      "summary": "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which would bring each of them about $250 million in cash at the midpoint of the price range while leaving the group in control of the company."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-08T22:12:00.242721+00:00",
+      "checked": "2026-12-09T07:27:45.763829+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-08T22:12:00.242721+00:00",
+      "checked": "2026-12-09T07:27:45.763829+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-08T22:12:00.242721+00:00",
+      "checked": "2026-12-09T07:27:45.763829+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-08T22:12:00.242721+00:00"
+  "updated": "2026-12-09T07:27:45.763829+00:00"
 }
