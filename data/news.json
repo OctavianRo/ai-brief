@@ -1,6 +1,78 @@
 {
   "articles": [
     {
+      "id": "6b94948123ab2faaca1464ba",
+      "title": "Cryptography for normies",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "source": "The Verge",
+      "published": "2026-12-10T17:37:01+00:00",
+      "topic": "Policy & safety",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty."
+    },
+    {
+      "id": "19da22fe1ca90469864dee21",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T16:39:55+00:00",
+      "topic": "Products & tools",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+    },
+    {
+      "id": "047c12a4b764056e578aa7f1",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T15:20:13+00:00",
+      "topic": "Products & tools",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+    },
+    {
+      "id": "32862f55b034ae5ab0ed6efe",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "source": "The Verge",
+      "published": "2026-12-10T15:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the company’s employees to…"
+    },
+    {
+      "id": "01eb3d304f435d29f9180216",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T14:58:02+00:00",
+      "topic": "Hardware",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic."
+    },
+    {
+      "id": "68e169364fed64d1d81bce0b",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "source": "The Verge",
+      "published": "2026-12-10T14:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "But as I tried to relay this information to the person I was grabbing coffee with, Gemini kept butting in. And on our short walk to the cafe, the AI first directed me down the wrong street and then cued me to make a left turn\nway\ntoo late."
+    },
+    {
+      "id": "af138dc56738005502692d5a",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T13:00:00+00:00",
+      "topic": "Business",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+    },
+    {
+      "id": "aca9324069f97c062ae0daba",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch",
+      "published": "2026-12-10T02:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+    },
+    {
       "id": "55fc62274a1356a0525e3e3a",
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
@@ -2627,96 +2699,24 @@
       "published": "2026-11-12T18:39:23+00:00",
       "topic": "Hardware",
       "summary": "Jensen Huang’s resignation raises questions about Nvidia’s commitment to open source AI, including its Hugging Face acquisition, open-weight models, and advocacy against restrictions, as the company navigates a leadership transition."
-    },
-    {
-      "id": "ce1eab2bbb5c79a9e4f64049",
-      "title": "The Jensen Huang scandal is hardly over",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032069/jensen-huang-resignation-affair-chips-smuggling",
-      "source": "The Verge",
-      "published": "2026-11-12T17:44:33+00:00",
-      "topic": "Hardware",
-      "summary": "I was certain, until the story of Jensen Huang's second affair hit, that Huang was bulletproof. After all, why wouldn't he be?"
-    },
-    {
-      "id": "cf8aede2b245e7bec292d7ba",
-      "title": "Hugging Face CEO vows to keep fighting for open source AI after Jensen Huang’s exit",
-      "url": "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:36:40+00:00",
-      "topic": "Business",
-      "summary": "Hugging Face's CEO pledged to keep fighting for open source AI after Huang's exit, raising questions about Nvidia's $12.9 billion acquisition."
-    },
-    {
-      "id": "0544f18fda8e323256631f35",
-      "title": "United Airlines blocks AI agents from booking flights, citing cybersecurity risks",
-      "url": "https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:17:58+00:00",
-      "topic": "Products & tools",
-      "summary": "The airline said it will not allow customers to use AI agents to book flights and manage reservations."
-    },
-    {
-      "id": "0039716ebb4ac156c62a9641",
-      "title": "SoftBank’s billion-dollar loss may have put a cap on AI’s natural gas ambitions",
-      "url": "https://techcrunch.com/2026/11/12/softbanks-billion-dollar-loss-may-have-put-a-cap-on-ais-natural-gas-ambitions/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:00:52+00:00",
-      "topic": "Business",
-      "summary": "SoftBank lost over $3 billion preordering natural gas turbines to power AI data centers. Here's what the loss means to power markets."
-    },
-    {
-      "id": "889dda614b5244142fc73907",
-      "title": "More game developers are starting to use generative AI",
-      "url": "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs",
-      "source": "The Verge",
-      "published": "2026-11-12T17:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "The survey is being published as the game industry continues to reckon with generative AI tools. While many game developers, particularly\nindie developers\n, have spoken out strongly against the technology, AI is at the center of indie awa …"
-    },
-    {
-      "id": "64a6f20ebcc4dac132a4e18a",
-      "title": "AI chatbots are recommending fake retail websites, study finds",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
-      "source": "The Verge",
-      "published": "2026-11-12T17:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "The\nstudy\nconducted by IP protection firm Podqi and shared exclusively with\nThe Verge\nprompted ChatGPT, Gemini, and Perplexity with a handful of shopping-related questions involving a selection of 151 brands. Questions included \"What are the top websites for buying [brand]?\"; \"Where can I find [brand] online?\"; and \"Does [brand] ship internationally?"
-    },
-    {
-      "id": "62853baff9e5dea322e4decd",
-      "title": "Phota Labs uses AI to turn everyday photos into professional-looking shots",
-      "url": "https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-looking-shots/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T17:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Rather than giving consumers yet another photo-editing tool, Phota Labs aims to use advances in AI to automate the editing process so it’s easier for anyone to turn everyday moments into better photos."
-    },
-    {
-      "id": "c32c9bb4ff06b22c45346198",
-      "title": "Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry",
-      "url": "https://techcrunch.com/2026/11/12/five-ways-jensen-huangs-ouster-from-nvidia-could-damage-the-ai-industry/",
-      "source": "TechCrunch",
-      "published": "2026-11-12T16:32:33+00:00",
-      "topic": "Hardware",
-      "summary": "Nvidia's ousted CEO Jensen Huang's downfall isn’t just your run-of-the-mill salacious billionaire sex scandal. He was using his influence to push the AI industry in some very specific ways."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-10T01:16:16.152493+00:00",
+      "checked": "2026-12-10T17:41:51.010245+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-10T01:16:16.152493+00:00",
+      "checked": "2026-12-10T17:41:51.010245+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-10T01:16:16.152493+00:00",
+      "checked": "2026-12-10T17:41:51.010245+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-10T01:16:16.152493+00:00"
+  "updated": "2026-12-10T17:41:51.010245+00:00"
 }
