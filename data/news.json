@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "6cdfccfe5e211bc722cc0402",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "published": "2026-12-12T19:13:02+00:00",
+      "topic": "Products & tools",
+      "summary": "Security firm\nTracebit\ndemonstrated that, in some cases,\nvideo games could distract AI agents\ntasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment."
+    },
+    {
+      "id": "fc7346e1d133e05a00a138df",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "published": "2026-12-12T18:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    },
+    {
+      "id": "2137846223283e0704ba0f76",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
+      "published": "2026-12-12T17:27:55+00:00",
+      "topic": "Business",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
+    {
+      "id": "145f5dd3b2f3ae577dae2a29",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "source": "The Verge",
+      "published": "2026-12-12T17:24:57+00:00",
+      "topic": "Hardware",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new\ntechnical report\nand\nblog post\npublished this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of…"
+    },
+    {
+      "id": "a9c456a3b56e835a632bb5a5",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "source": "The Verge",
+      "published": "2026-12-12T12:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "Most of this year's bigger AI \"films\" like\nOdysseus: The Fall\nhave just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were\ntrying to mimic the look and feel\nof professionally produced, prestige features."
+    },
+    {
       "id": "bf81f85f80fb0163437bf659",
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
@@ -2654,69 +2699,24 @@
       "published": "2026-11-13T22:43:00+00:00",
       "topic": "Business",
       "summary": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
-    },
-    {
-      "id": "754f24889ed9e00a6da88e40",
-      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-      "source": "The Verge",
-      "published": "2026-11-13T20:45:10+00:00",
-      "topic": "Products & tools",
-      "summary": "After adding a card to the wallet, your Dots agents can use it to buy things in response to your prompts, but they'll check in with you each time before checking out. OpenAI's\nsupport page\nsays every purchase with ChatGPT Wallet requires a security check with biometric verification like Face ID or a fingerprint scan."
-    },
-    {
-      "id": "b96c8f1ce3eaba55d8f9d7ee",
-      "title": "AI agent startup LangChain hits $3B valuation",
-      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T19:37:57+00:00",
-      "topic": "Products & tools",
-      "summary": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith."
-    },
-    {
-      "id": "6669a4d19d8d97224289adfc",
-      "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
-      "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T18:40:30+00:00",
-      "topic": "Hardware",
-      "summary": "New research shows the most advanced AI models from China were trained on banned Nvidia chips."
-    },
-    {
-      "id": "cd336cbdb7962f39cc94b911",
-      "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-      "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T16:00:12+00:00",
-      "topic": "Products & tools",
-      "summary": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S. Pro subscribers."
-    },
-    {
-      "id": "73b823aa24f5b8c88ebe2281",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T15:58:00+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-12T03:56:43.710882+00:00",
+      "checked": "2026-12-12T22:54:33.120187+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-12T03:56:43.710882+00:00",
+      "checked": "2026-12-12T22:54:33.120187+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-12T03:56:43.710882+00:00",
+      "checked": "2026-12-12T22:54:33.120187+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-12T03:56:43.710882+00:00"
+  "updated": "2026-12-12T22:54:33.120187+00:00"
 }
