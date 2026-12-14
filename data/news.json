@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "147ee710fd9342b7d31e5f34",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T19:33:17+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "id": "5c4642ceada790708415cc27",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T16:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+    },
+    {
+      "id": "2cc31cfc788505769965b190",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch",
+      "published": "2026-12-13T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+    },
+    {
       "id": "6cdfccfe5e211bc722cc0402",
       "title": "Researchers derailed AI cyberattacks with video games",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-14T17:30:00+00:00",
       "topic": "Business",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-    },
-    {
-      "id": "6c2539c06ead4df205307d96",
-      "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-      "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-      "source": "The Verge",
-      "published": "2026-11-14T15:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University. This episode is part two of our series on AI in real life."
-    },
-    {
-      "id": "96048276e5de0ccf8cbe79a8",
-      "title": "Amazon has a plan to index the world’s online shopping data",
-      "url": "https://www.theverge.com/tech/1033697/amazon-world-product-graph-ai-search",
-      "source": "The Verge",
-      "published": "2026-11-13T23:49:11+00:00",
-      "topic": "Products & tools",
-      "summary": "Amazon has plans to build a vault of data on every product sold anywhere on the internet, even products Amazon doesn't sell, and make the information available through its own site, according to\nReuters\n. The project, called the \"World Product Graph,\" is meant to make it less likely that shoppers leave Amazon to do their product research on Reddit or…"
-    },
-    {
-      "id": "a53b6d6797d1d8cee9d094bf",
-      "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-      "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-      "source": "TechCrunch",
-      "published": "2026-11-13T22:43:00+00:00",
-      "topic": "Business",
-      "summary": "Nvidia poured tens of billions into AI startups under Huang. Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-13T09:54:07.163772+00:00",
+      "checked": "2026-12-14T02:19:34.433890+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-13T09:54:07.163772+00:00",
+      "checked": "2026-12-14T02:19:34.433890+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-13T09:54:07.163772+00:00",
+      "checked": "2026-12-14T02:19:34.433890+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-13T09:54:07.163772+00:00"
+  "updated": "2026-12-14T02:19:34.433890+00:00"
 }
