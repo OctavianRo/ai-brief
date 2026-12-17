@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "a12bc9dd0fdde736c93cae2f",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T15:21:16+00:00",
+      "topic": "Products & tools",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    },
+    {
+      "id": "5fecc9d7a6dd8665369bab59",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge",
+      "published": "2026-12-17T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group."
+    },
+    {
+      "id": "40dbfac25aab41f7b3a42e2a",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge",
+      "published": "2026-12-17T13:30:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all\nwarned\ntheir customers: If you give an AI agent access to your account, don't come crying to us."
+    },
+    {
+      "id": "ae3d9de5f0b57572b28fbd16",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-17T09:40:09+00:00",
+      "topic": "Models & research",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and\neven improve itself\n."
+    },
+    {
       "id": "c15a5e33bf07a7d9bd87fc4d",
       "title": "How Higgsfield built a fast-growing business around AI video",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-18T23:18:35+00:00",
       "topic": "Models & research",
       "summary": "New York, Los Angeles, and Chicago schools are considering Google alternatives after the company said it will disable Search for schools that opt out of its AI features, according to\nThe New York Times\n. Starting next year, schools will not have the option to disable Gemini-powered features without also disabling Search."
-    },
-    {
-      "id": "49ff21afd78ef9de5ec7b048",
-      "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T22:58:11+00:00",
-      "topic": "Products & tools",
-      "summary": "Microsoft's CEO says AI agents could disrupt advertising-driven business models, forcing companies like Amazon to rethink how they compete for customers."
-    },
-    {
-      "id": "aed3ea0dfc61854d1cd692e6",
-      "title": "Anthropic prices IPO at $83 a share, above projected range",
-      "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T22:11:15+00:00",
-      "topic": "AI overview",
-      "summary": "The long-awaited IPO reportedly values the company at $1.5 trillion on a fully diluted basis."
-    },
-    {
-      "id": "734339654a32d098c3aef7f5",
-      "title": "Palmer Luckey warns AI-powered cyberattacks are outpacing defenses: ‘It’s time to start running’",
-      "url": "https://techcrunch.com/2026/11/18/palmer-luckey-warns-ai-powered-cyberattacks-are-outpacing-defenses-its-time-to-start-running/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T21:34:13+00:00",
-      "topic": "AI overview",
-      "summary": "The Anduril co-founder says outdated technology is leaving systems vulnerable to a new wave of AI-enabled attacks."
-    },
-    {
-      "id": "53453b71f99b11c73bbdda07",
-      "title": "Snapchat now lets developers build AR Lenses with AI assistants like Claude Code and Cursor",
-      "url": "https://techcrunch.com/2026/11/18/snapchat-now-lets-developers-build-ar-lenses-with-ai-coding-assistants-like-claude-code-and-cursor/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T19:56:39+00:00",
-      "topic": "Products & tools",
-      "summary": "Lens creators can describe the Lens they want in plain language, and their AI assistant handles the process from start to finish, Snapchat says."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-17T09:35:00.458012+00:00",
+      "checked": "2026-12-17T17:03:11.086442+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-17T09:35:00.458012+00:00",
+      "checked": "2026-12-17T17:03:11.086442+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-17T09:35:00.458012+00:00",
+      "checked": "2026-12-17T17:03:11.086442+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-17T09:35:00.458012+00:00"
+  "updated": "2026-12-17T17:03:11.086442+00:00"
 }
