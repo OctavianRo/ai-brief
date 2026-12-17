@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "id": "5b22c120811876226d9e1e6f",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source": "The Verge",
+      "published": "2026-12-17T18:53:08+00:00",
+      "topic": "Models & research",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe."
+    },
+    {
+      "id": "a7698175fa0aa77818f3f35c",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:29:37+00:00",
+      "topic": "Models & research",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+    },
+    {
+      "id": "26bf876358f1e7adae816e23",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge",
+      "published": "2026-12-17T18:12:25+00:00",
+      "topic": "Models & research",
+      "summary": "A new\nquick write beta feature\nin the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard…"
+    },
+    {
+      "id": "e5f0b4156fa3d4def0af07cd",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:09:35+00:00",
+      "topic": "Products & tools",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    },
+    {
+      "id": "0cdb6ac63772f77f75a71661",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T18:00:08+00:00",
+      "topic": "Models & research",
+      "summary": "Claude can also now live translate a conversation with another person"
+    },
+    {
+      "id": "aa3ea7c82288f40e24433991",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T17:42:57+00:00",
+      "topic": "Hardware",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+    },
+    {
       "id": "a12bc9dd0fdde736c93cae2f",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
@@ -2645,78 +2699,24 @@
       "published": "2026-11-19T14:54:39+00:00",
       "topic": "AI overview",
       "summary": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead."
-    },
-    {
-      "id": "60ff07a70f51c3692ee09240",
-      "title": "With the biggest IPO of all time, Anthropic’s ‘good guy’ reputation is on the line",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037459/anthropic-ipo-safe-ai-reputation-power-structure",
-      "source": "The Verge",
-      "published": "2026-11-19T14:25:37+00:00",
-      "topic": "Business",
-      "summary": "Today is a new beginning for Anthropic: a years-in-the-making IPO that beat out SpaceX for most valuable of all time, having raised $81.3 billion and set an important precedent for the other public AI lab debuts to come. But it's not simply a financial milestone."
-    },
-    {
-      "id": "b5b2890766e5da552ea917c0",
-      "title": "I let Apple’s always-listening AI summarize my life for two weeks",
-      "url": "https://www.theverge.com/tech/1037100/apple-siri-recap-audio-intelligence-hands-on",
-      "source": "The Verge",
-      "published": "2026-11-19T13:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Siri Recap can be turned on or off manually from the wrist. Was it worth it?"
-    },
-    {
-      "id": "c263b280fabbf4887d0f127a",
-      "title": "Canva adds an AI ‘off’ button",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037126/canva-ai-features-off-button",
-      "source": "The Verge",
-      "published": "2026-11-19T12:30:00+00:00",
-      "topic": "Products & tools",
-      "summary": "This toggle doesn't turn off\nevery\nAI-powered feature on Canva, however. That includes Canva's background remover and its Magic Grab tool, which lets you select an object in an image and move it somewhere else."
-    },
-    {
-      "id": "108d95f376814446edb6b674",
-      "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T00:42:56+00:00",
-      "topic": "AI overview",
-      "summary": "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October, essentially urging them to voluntarily quit, rather than reducing the workforce via another massive layoff. The short answer is AI, but not in the way you might expect."
-    },
-    {
-      "id": "afb1f8fc849417dafc40566f",
-      "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-      "source": "TechCrunch",
-      "published": "2026-11-18T23:45:00+00:00",
-      "topic": "AI overview",
-      "summary": "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opportunities and new challenges for securing much of the connected world."
-    },
-    {
-      "id": "d8ba4398191c3d4681c92784",
-      "title": "The nation’s largest school districts consider ditching Google Search",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-      "source": "The Verge",
-      "published": "2026-11-18T23:18:35+00:00",
-      "topic": "Models & research",
-      "summary": "New York, Los Angeles, and Chicago schools are considering Google alternatives after the company said it will disable Search for schools that opt out of its AI features, according to\nThe New York Times\n. Starting next year, schools will not have the option to disable Gemini-powered features without also disabling Search."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-17T17:03:11.086442+00:00",
+      "checked": "2026-12-17T22:39:21.590162+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-17T17:03:11.086442+00:00",
+      "checked": "2026-12-17T22:39:21.590162+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-17T17:03:11.086442+00:00",
+      "checked": "2026-12-17T22:39:21.590162+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-17T17:03:11.086442+00:00"
+  "updated": "2026-12-17T22:39:21.590162+00:00"
 }
