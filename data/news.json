@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "c15a5e33bf07a7d9bd87fc4d",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "published": "2026-12-17T04:53:24+00:00",
+      "topic": "Business",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+    },
+    {
       "id": "cde4124590239b2ed0556b1d",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-18T19:56:39+00:00",
       "topic": "Products & tools",
       "summary": "Lens creators can describe the Lens they want in plain language, and their AI assistant handles the process from start to finish, Snapchat says."
-    },
-    {
-      "id": "d023ba6fde32bc2f03d6e165",
-      "title": "Trump’s latest land grab is an AI hub in the Philippines",
-      "url": "https://www.theverge.com/policy/1036749/trump-ai-chip-data-center-us-philippines-pax-silica",
-      "source": "The Verge",
-      "published": "2026-11-18T19:40:36+00:00",
-      "topic": "AI overview",
-      "summary": "President Donald Trump was greeted by no less than five beauty queens when he landed in the Philippines on Tuesday,\naccording to local news outlet\nRappler\n. As he\nstepped onto the tarmac\n, a child handed him small US and Philippine flags."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-17T02:59:37.136312+00:00",
+      "checked": "2026-12-17T09:35:00.458012+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-17T02:59:37.136312+00:00",
+      "checked": "2026-12-17T09:35:00.458012+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-17T02:59:37.136312+00:00",
+      "checked": "2026-12-17T09:35:00.458012+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-17T02:59:37.136312+00:00"
+  "updated": "2026-12-17T09:35:00.458012+00:00"
 }
