@@ -1,13 +1,40 @@
 {
   "articles": [
     {
+      "id": "459b9f1e320ff2ad340c5eb6",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "published": "2026-12-18T22:37:33+00:00",
+      "topic": "Business",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a\npolicy statement\nabout these \"reverse acquihires\" saying that the deals still need to be reported as required by…"
+    },
+    {
+      "id": "5600f3c41c060f453b48dd31",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T22:19:44+00:00",
+      "topic": "AI overview",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "id": "f7a0e2eee2b39cf8f707fb7a",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T20:48:26+00:00",
+      "topic": "Models & research",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
       "id": "89e5ed66400dbe232190aa39",
       "title": "OpenAI adds live video chat to ChatGPT",
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch",
       "published": "2026-12-18T16:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "The feature is powered by a new model called GPT-Live-1.2"
+      "topic": "Products & tools",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
     },
     {
       "id": "7d4d9ecdf3e686847ec4d8d3",
@@ -34,7 +61,7 @@
       "source": "TechCrunch",
       "published": "2026-12-18T01:32:25+00:00",
       "topic": "Models & research",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming."
     },
     {
       "id": "5b22c120811876226d9e1e6f",
@@ -47,7 +74,7 @@
     },
     {
       "id": "a7698175fa0aa77818f3f35c",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "source": "TechCrunch",
       "published": "2026-12-17T18:29:37+00:00",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-19T18:21:13+00:00",
       "topic": "Models & research",
       "summary": "Google's Gemini app for macOS now has computer use, meaning it can help you \"get multi-step tasks done across your local files, desktop apps, and the web,\"\nthe company says\n. Google suggests the feature might be useful for things like speeding up workflows, filling in forms, making presentations, and listing items for sale."
-    },
-    {
-      "id": "3a850c903b02169f2b985d19",
-      "title": "Google gives Gemini the ability to use your Mac for you",
-      "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T18:09:11+00:00",
-      "topic": "Models & research",
-      "summary": "Google's latest update to Gemini brings an AI agent to the Mac that can organize files, fill out forms, and tackle multistep workflows."
-    },
-    {
-      "id": "ee20d352f0da08b76e7e3c02",
-      "title": "Meta’s AI agent Muse is mixing up conversations and could be exposing private data, report says",
-      "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T17:38:40+00:00",
-      "topic": "Products & tools",
-      "summary": "In some of these instances, employees said Muse surfaced messages about childcare requests they never made, career advice they never asked for, product orders they never placed, and bank account balances that didn't belong to them."
-    },
-    {
-      "id": "c12b546d5a71cb458f54fcb8",
-      "title": "Anthropic hits Nasdaq exchanges at $111, 33% above IPO price",
-      "url": "https://techcrunch.com/2026/11/19/anthropic-hits-nasdaq-exchanges-at-110-27-above-ipo-price/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T16:59:23+00:00",
-      "topic": "Business",
-      "summary": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-18T16:36:40.748553+00:00",
+      "checked": "2026-12-18T22:37:47.600489+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-18T16:36:40.748553+00:00",
+      "checked": "2026-12-18T22:37:47.600489+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-18T16:36:40.748553+00:00",
+      "checked": "2026-12-18T22:37:47.600489+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-18T16:36:40.748553+00:00"
+  "updated": "2026-12-18T22:37:47.600489+00:00"
 }
