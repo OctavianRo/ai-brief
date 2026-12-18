@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "7746de6878ba81a6a938a06e",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T01:32:25+00:00",
+      "topic": "Models & research",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming."
+    },
+    {
       "id": "5b22c120811876226d9e1e6f",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-19T15:16:45+00:00",
       "topic": "Products & tools",
       "summary": "ChatGPT can receive audio prompts from your microphone faster now with a\nLive Dictation feature\nthat transcribes as you speak, rather than waiting until you finish recording. It's\nrolling out now\nglobally on all ChatGPT plans on the web, desktop app, and iOS and Android apps."
-    },
-    {
-      "id": "ddb4b8e8befa63e4944ce484",
-      "title": "Anthropic’s IPO puts AI’s circular financing boom to the test",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-puts-ais-circular-financing-boom-to-the-test/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T14:54:39+00:00",
-      "topic": "AI overview",
-      "summary": "Anthropic faces enormous compute commitments as it goes public, but its biggest infrastructure partners, including Amazon and Google, could continue profiting from AI even if Anthropic loses its lead."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-17T22:39:21.590162+00:00",
+      "checked": "2026-12-18T01:55:24.450082+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-17T22:39:21.590162+00:00",
+      "checked": "2026-12-18T01:55:24.450082+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-17T22:39:21.590162+00:00",
+      "checked": "2026-12-18T01:55:24.450082+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-17T22:39:21.590162+00:00"
+  "updated": "2026-12-18T01:55:24.450082+00:00"
 }
