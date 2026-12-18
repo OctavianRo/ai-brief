@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "89e5ed66400dbe232190aa39",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch",
+      "published": "2026-12-18T16:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2"
+    },
+    {
+      "id": "7d4d9ecdf3e686847ec4d8d3",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge",
+      "published": "2026-12-18T13:00:03+00:00",
+      "topic": "Models & research",
+      "summary": "In a\nblog post\npublished Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our…"
+    },
+    {
       "id": "9f85da13e9371d8e1530c39d",
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
@@ -11,7 +29,7 @@
     },
     {
       "id": "7746de6878ba81a6a938a06e",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch",
       "published": "2026-12-18T01:32:25+00:00",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-19T16:59:23+00:00",
       "topic": "Business",
       "summary": "Anthropic's IPO price was set at $83, representing more than $80 billion in new capital raised."
-    },
-    {
-      "id": "294f494c3d9f12c9110786f2",
-      "title": "Anthropic starts trading on Wall Street",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-      "source": "The Verge",
-      "published": "2026-11-19T16:52:01+00:00",
-      "topic": "Business",
-      "summary": "Anthropic CEO Dario Amodei speaks at the Nasdaq ahead of his company’s public debut. | Photo: Michael Nagle / Bloomberg via Getty Images\nAnthropic has officially gone public."
-    },
-    {
-      "id": "d708a4dbf97db5f26e869833",
-      "title": "At Nasdaq opening bell, Anthropic CEO recommits to pacing AI development",
-      "url": "https://techcrunch.com/2026/11/19/at-nasdaq-opening-bell-anthropic-ceo-recommits-to-pacing-ai-development/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T16:19:41+00:00",
-      "topic": "AI overview",
-      "summary": "In his Nasdaq opening bell speech, Dario Amodei reiterated Anthropic's commitment to pacing AI development, regardless of business or political pressure."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-18T09:08:05.503976+00:00",
+      "checked": "2026-12-18T16:36:40.748553+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-18T09:08:05.503976+00:00",
+      "checked": "2026-12-18T16:36:40.748553+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-18T09:08:05.503976+00:00",
+      "checked": "2026-12-18T16:36:40.748553+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-18T09:08:05.503976+00:00"
+  "updated": "2026-12-18T16:36:40.748553+00:00"
 }
