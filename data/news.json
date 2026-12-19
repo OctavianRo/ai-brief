@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "a077186f78fc98deaefc17c8",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "published": "2026-12-19T15:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Today,\nVerge\nsenior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover."
+    },
+    {
+      "id": "b17f2fbfd07a386d2c3c70bd",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "published": "2026-12-19T14:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI\n, which had\nthe biggest launch of any video game ever in the US\n, is a huge technical achievement, but also one filled with\ncarefully crafted details\nthat make it feel as if a human designer anticipated your every…"
+    },
+    {
+      "id": "b90502634573b200514b604e",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "published": "2026-12-19T13:00:00+00:00",
+      "topic": "AI overview",
+      "summary": "This week, I've been reading about\nMira Murati\nand\nAI computers\nand\nprofessional stone skimmers\n, watching Gary Gulman's excellent new\nstand-up special\n, becoming surprisingly emotional at\nan XKCD comic\n, turning my Xteink reader into an MP3 player with\nCrossfade\n, listening to ProPublica's excellent\nPaper Trail\npodcast, wondering how in the world to…"
+    },
+    {
       "id": "d28fc1877bc1c49fc87a1a37",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-19T21:42:31+00:00",
       "topic": "Products & tools",
       "summary": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say."
-    },
-    {
-      "id": "b331a244d62b8fc868610466",
-      "title": "Meta’s Muse Charm might cost $300",
-      "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-      "source": "The Verge",
-      "published": "2026-11-19T20:22:17+00:00",
-      "topic": "Products & tools",
-      "summary": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300,\naccording to\nThe Information\n. CEO Mark Zuckerberg revealed the gadget\nearlier this year\nand said the company expected to ship the Charm \"in time for the holidays in December,\" but he didn't provide a price at the time."
-    },
-    {
-      "id": "1fbaae0c3ffb18e8c78aacd8",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T20:18:49+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure."
-    },
-    {
-      "id": "c363e4ee1aa6f6ac6b578005",
-      "title": "Google is putting AI chats right on the homepage",
-      "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "source": "The Verge",
-      "published": "2026-11-19T20:05:06+00:00",
-      "topic": "AI overview",
-      "summary": "Google is updating its homepage to include AI searches. In\na post on X\n, Google's vice president of product, Robby Stein, shows how you can now open a collapsible sidebar to view and continue your AI chats."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-19T08:53:35.725643+00:00",
+      "checked": "2026-12-19T15:40:25.591677+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-19T08:53:35.725643+00:00",
+      "checked": "2026-12-19T15:40:25.591677+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-19T08:53:35.725643+00:00",
+      "checked": "2026-12-19T15:40:25.591677+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-19T08:53:35.725643+00:00"
+  "updated": "2026-12-19T15:40:25.591677+00:00"
 }
