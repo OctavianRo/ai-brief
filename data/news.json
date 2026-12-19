@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "eea2e5520836a5ecc388f611",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:43:28+00:00",
+      "topic": "Products & tools",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+    },
+    {
+      "id": "dee0a60b25195ed253e2c212",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "published": "2026-12-19T20:05:57+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
       "id": "a077186f78fc98deaefc17c8",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-19T21:59:35+00:00",
       "topic": "Hardware",
       "summary": "By Thursday, the company's\nstock price\nwas hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings pop on Tuesday night. Meanwhile, Wall Street was paying up for one of Nvidia's biggest customers as Anthropic made its Nasdaq debut at $111.50 per share - 34 percent higher than…"
-    },
-    {
-      "id": "094a4dd2aa9bf45ff9eca9b6",
-      "title": "Meta’s new Muse Charm device may cost $300",
-      "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T21:58:06+00:00",
-      "topic": "AI overview",
-      "summary": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable."
-    },
-    {
-      "id": "80283102200146719cd0e93f",
-      "title": "These tech outages are giving Y2K, AI agent style",
-      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-      "source": "TechCrunch",
-      "published": "2026-11-19T21:42:31+00:00",
-      "topic": "Products & tools",
-      "summary": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-19T15:40:25.591677+00:00",
+      "checked": "2026-12-19T21:52:33.428212+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-19T15:40:25.591677+00:00",
+      "checked": "2026-12-19T21:52:33.428212+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-19T15:40:25.591677+00:00",
+      "checked": "2026-12-19T21:52:33.428212+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-19T15:40:25.591677+00:00"
+  "updated": "2026-12-19T21:52:33.428212+00:00"
 }
