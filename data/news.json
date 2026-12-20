@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "8eb530568dbecf8eab5cd348",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "published": "2026-12-20T11:59:15+00:00",
+      "topic": "AI overview",
+      "summary": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades."
+    },
+    {
       "id": "eea2e5520836a5ecc388f611",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-19T22:31:41+00:00",
       "topic": "Products & tools",
       "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to\na now-removed\njob listing\nspotted\nby\nBloomberg\n, which said Apple is looking for an engineer to lead the creation of an agentic AI assistant."
-    },
-    {
-      "id": "a16a060150c59a522d90c6f4",
-      "title": "A brief history of Nvidia’s recent stock fluctuations",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-      "source": "The Verge",
-      "published": "2026-11-19T21:59:35+00:00",
-      "topic": "Hardware",
-      "summary": "By Thursday, the company's\nstock price\nwas hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings pop on Tuesday night. Meanwhile, Wall Street was paying up for one of Nvidia's biggest customers as Anthropic made its Nasdaq debut at $111.50 per share - 34 percent higher than…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-20T08:58:55.076771+00:00",
+      "checked": "2026-12-20T15:56:22.884395+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-20T08:58:55.076771+00:00",
+      "checked": "2026-12-20T15:56:22.884395+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-20T08:58:55.076771+00:00",
+      "checked": "2026-12-20T15:56:22.884395+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-20T08:58:55.076771+00:00"
+  "updated": "2026-12-20T15:56:22.884395+00:00"
 }
