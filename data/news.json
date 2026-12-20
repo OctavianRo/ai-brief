@@ -1,6 +1,33 @@
 {
   "articles": [
     {
+      "id": "3c8ab643b440952f2cf5b969",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T21:48:42+00:00",
+      "topic": "AI overview",
+      "summary": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+      "id": "3856b089fcb2acaaa86d0d2c",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T17:26:34+00:00",
+      "topic": "AI overview",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+    },
+    {
+      "id": "e31198c1f048eeac30e9683c",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "published": "2026-12-20T16:10:00+00:00",
+      "topic": "AI overview",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+    },
+    {
       "id": "8eb530568dbecf8eab5cd348",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -2672,51 +2699,24 @@
       "published": "2026-11-20T12:30:47+00:00",
       "topic": "Products & tools",
       "summary": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal…"
-    },
-    {
-      "id": "8288c457eabd2464774e3857",
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "source": "TechCrunch",
-      "published": "2026-11-20T00:56:01+00:00",
-      "topic": "Products & tools",
-      "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots."
-    },
-    {
-      "id": "327354b7a28e2854b8fde8df",
-      "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "source": "TechCrunch",
-      "published": "2026-11-20T00:43:50+00:00",
-      "topic": "Business",
-      "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion."
-    },
-    {
-      "id": "f8133dc16aac0ad50d902819",
-      "title": "Apple is hiring engineers to build its own AI agent",
-      "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "source": "The Verge",
-      "published": "2026-11-19T22:31:41+00:00",
-      "topic": "Products & tools",
-      "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to\na now-removed\njob listing\nspotted\nby\nBloomberg\n, which said Apple is looking for an engineer to lead the creation of an agentic AI assistant."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-20T15:56:22.884395+00:00",
+      "checked": "2026-12-20T22:07:21.762491+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-20T15:56:22.884395+00:00",
+      "checked": "2026-12-20T22:07:21.762491+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-20T15:56:22.884395+00:00",
+      "checked": "2026-12-20T22:07:21.762491+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-20T15:56:22.884395+00:00"
+  "updated": "2026-12-20T22:07:21.762491+00:00"
 }
