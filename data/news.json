@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "07e44abd1b4fe77c222568d8",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "published": "2026-12-21T02:03:04+00:00",
+      "topic": "Models & research",
+      "summary": "Months after OpenAI\nrevamped security controls on testing AI models\nafter one of its projects hacked Hugging Face and others, the company\nsaid on Sunday evening\nthat another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up…"
+    },
+    {
       "id": "1502e7ab6d6947452fcf6f47",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-20T16:34:13+00:00",
       "topic": "Models & research",
       "summary": "Anthropic went public on November 19th, 2026. | Photo: Getty Images\nAnthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades."
-    },
-    {
-      "id": "4d2d20d171989c2fb3d05f87",
-      "title": "Six AI-powered gadgets that could make your home office smarter",
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-      "source": "TechCrunch",
-      "published": "2026-11-20T14:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-21T01:48:27.246176+00:00",
+      "checked": "2026-12-21T10:03:18.582332+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-21T01:48:27.246176+00:00",
+      "checked": "2026-12-21T10:03:18.582332+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-21T01:48:27.246176+00:00",
+      "checked": "2026-12-21T10:03:18.582332+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-21T01:48:27.246176+00:00"
+  "updated": "2026-12-21T10:03:18.582332+00:00"
 }
