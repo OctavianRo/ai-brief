@@ -1,6 +1,15 @@
 {
   "articles": [
     {
+      "id": "1502e7ab6d6947452fcf6f47",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "published": "2026-12-21T01:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+    },
+    {
       "id": "3c8ab643b440952f2cf5b969",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-20T14:00:00+00:00",
       "topic": "AI overview",
       "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace."
-    },
-    {
-      "id": "af7d30f58230f92314a9dd49",
-      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "source": "The Verge",
-      "published": "2026-11-20T12:30:47+00:00",
-      "topic": "Products & tools",
-      "summary": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-20T22:07:21.762491+00:00",
+      "checked": "2026-12-21T01:48:27.246176+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-20T22:07:21.762491+00:00",
+      "checked": "2026-12-21T01:48:27.246176+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-20T22:07:21.762491+00:00",
+      "checked": "2026-12-21T01:48:27.246176+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-20T22:07:21.762491+00:00"
+  "updated": "2026-12-21T01:48:27.246176+00:00"
 }
