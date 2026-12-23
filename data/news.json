@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "0b064ee74d93b6c6daa4537c",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:51:10+00:00",
+      "topic": "Products & tools",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+    },
+    {
+      "id": "77dd9fc472c299888e829459",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Technology Review",
+      "published": "2026-12-23T17:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy."
+    },
+    {
+      "id": "97f29dd5695c59fe0b20fd0c",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T16:43:29+00:00",
+      "topic": "Products & tools",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
+    },
+    {
+      "id": "80a48f888933360da5d01272",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source": "The Verge",
+      "published": "2026-12-23T16:07:21+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to\na new\npair\nof reports\nfrom the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent…"
+    },
+    {
+      "id": "51a741208226a7658724b727",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "source": "The Verge",
+      "published": "2026-12-23T15:13:22+00:00",
+      "topic": "Models & research",
+      "summary": "On Monday, Anthropic\nreleased\nClaude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them."
+    },
+    {
       "id": "b5724d4598ae7e62fceabb15",
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
@@ -2654,69 +2699,24 @@
       "published": "2026-11-24T18:15:00+00:00",
       "topic": "Business",
       "summary": "Though\nDavid Fincher\n's fans had been eagerly anticipating\nThe Further Mis-Adventures of Cliff Booth\n, early screenings of the\nOnce Upon a Time in Hollywood\nsequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it feel more…"
-    },
-    {
-      "id": "a15f266d5fa6e5a5fe678e8e",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T18:02:59+00:00",
-      "topic": "Products & tools",
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws."
-    },
-    {
-      "id": "09e62d6e11167de49a84f0ef",
-      "title": "Tidal will start banning AI-generated music next month",
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "source": "The Verge",
-      "published": "2026-11-24T17:17:09+00:00",
-      "topic": "Policy & safety",
-      "summary": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day,\naccording to Tidal music lead Robert Andersen\n."
-    },
-    {
-      "id": "08a6094b9f24b3f9375f2a62",
-      "title": "Meta brings its Muse AI assistant directly into Instagram DMs",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T17:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "The new integration gets rid of the need for users to toggle between Instagram and the Muse app when they want to interact with the AI agent."
-    },
-    {
-      "id": "022f717aafc7a3a3d2acfb3b",
-      "title": "Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T16:46:00+00:00",
-      "topic": "Policy & safety",
-      "summary": "The company said it will still accept songs that were made with AI assistance, but not fully generated."
-    },
-    {
-      "id": "9b7f0538ab9342259f2c86b6",
-      "title": "Jensen Huang deepfakes are the hot new AI slop",
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "source": "The Verge",
-      "published": "2026-11-24T16:30:00+00:00",
-      "topic": "Hardware",
-      "summary": "Jensen Huang is partying it up in Ibiza. In\na video\nwith nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-23T14:38:27.649048+00:00",
+      "checked": "2026-12-23T20:26:46.236200+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-23T14:38:27.649048+00:00",
+      "checked": "2026-12-23T20:26:46.236200+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-23T14:38:27.649048+00:00",
+      "checked": "2026-12-23T20:26:46.236200+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-23T14:38:27.649048+00:00"
+  "updated": "2026-12-23T20:26:46.236200+00:00"
 }
