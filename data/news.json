@@ -19,6 +19,15 @@
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
     },
     {
+      "id": "1cc0345fc45a9f5e190ffebd",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "source": "TechCrunch",
+      "published": "2026-12-23T18:12:10+00:00",
+      "topic": "AI overview",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+    },
+    {
       "id": "77dd9fc472c299888e829459",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-24T21:19:52+00:00",
       "topic": "Business",
       "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-    },
-    {
-      "id": "b68502d162ee9e06f7de3106",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "source": "TechCrunch",
-      "published": "2026-11-24T18:30:42+00:00",
-      "topic": "Business",
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-24T02:59:59.253925+00:00",
+      "checked": "2026-12-24T10:04:53.857522+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-24T02:59:59.253925+00:00",
+      "checked": "2026-12-24T10:04:53.857522+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-24T02:59:59.253925+00:00",
+      "checked": "2026-12-24T10:04:53.857522+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-24T02:59:59.253925+00:00"
+  "updated": "2026-12-24T10:04:53.857522+00:00"
 }
