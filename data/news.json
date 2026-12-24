@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "7e12c791861cb19e1b334abe",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "published": "2026-12-24T22:32:42+00:00",
+      "topic": "Products & tools",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+    },
+    {
+      "id": "3a72219d3dbc15acd3c950e2",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge",
+      "published": "2026-12-24T18:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "When the R1 was released in 2024 it underwhelmed -\nThe Verge\ngave it\n3/10 in our review\n, calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions."
+    },
+    {
       "id": "7d4a715e87ef99d0d05d8d67",
       "title": "Why tech made us feel insane this year",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-25T15:41:43+00:00",
       "topic": "Hardware",
       "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck."
-    },
-    {
-      "id": "8309588c20e1138eb4c3bfaf",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "source": "The Verge",
-      "published": "2026-11-25T14:12:33+00:00",
-      "topic": "Business",
-      "summary": "As reported by\nFortune\n, Amazon is concerned that it could lose advertising revenue by allowing Muse on its site, since it depends on actual humans seeing ads across its online marketplace. It's also reportedly worried about the quality of the product search results that Muse will present to users, as well as whether the AI age …"
-    },
-    {
-      "id": "9d204a99ce77317cf5efd4a2",
-      "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "source": "TechCrunch",
-      "published": "2026-11-25T14:10:18+00:00",
-      "topic": "Products & tools",
-      "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-24T17:31:38.952186+00:00",
+      "checked": "2026-12-24T23:20:44.351468+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-24T17:31:38.952186+00:00",
+      "checked": "2026-12-24T23:20:44.351468+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-24T17:31:38.952186+00:00",
+      "checked": "2026-12-24T23:20:44.351468+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-24T17:31:38.952186+00:00"
+  "updated": "2026-12-24T23:20:44.351468+00:00"
 }
