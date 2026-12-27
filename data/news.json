@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "5677e413727ce4aacd08270a",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T19:32:22+00:00",
+      "topic": "Models & research",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
+    {
+      "id": "feac6f0f4d6c1a5298abe3f4",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch",
+      "published": "2026-12-27T17:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
       "id": "0f9f14b037ed8a615b887e90",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
@@ -2681,42 +2699,24 @@
       "published": "2026-11-25T19:44:24+00:00",
       "topic": "Models & research",
       "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
-    },
-    {
-      "id": "8b23f29d590b586f5e61e5b4",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "source": "TechCrunch",
-      "published": "2026-11-25T18:11:46+00:00",
-      "topic": "Policy & safety",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-    },
-    {
-      "id": "17929128d139e3d01b22009c",
-      "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "source": "The Verge",
-      "published": "2026-11-25T17:44:51+00:00",
-      "topic": "Hardware",
-      "summary": "In\nan announcement on Wednesday\n, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned\ncompany's \"Starmind\" initiative\n. With\nseveral others also pursuing the idea of putting AI data centers in space\n, including Google and Blue Origin, this is the first approval the agency has granted for a…"
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-27T17:15:33.170763+00:00",
+      "checked": "2026-12-27T22:45:43.471035+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-27T17:15:33.170763+00:00",
+      "checked": "2026-12-27T22:45:43.471035+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-27T17:15:33.170763+00:00",
+      "checked": "2026-12-27T22:45:43.471035+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-27T17:15:33.170763+00:00"
+  "updated": "2026-12-27T22:45:43.471035+00:00"
 }
