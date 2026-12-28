@@ -1,6 +1,60 @@
 {
   "articles": [
     {
+      "id": "54e26f838491972df5411dfa",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T20:33:01+00:00",
+      "topic": "Business",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
+      "id": "cff45173d5416087ebe555e5",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "published": "2026-12-28T15:13:10+00:00",
+      "topic": "Hardware",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law,\nas reported earlier by CNBC\n. In a Truth Social\npost on Sunday\n, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"\nCongress unanimously passed the…"
+    },
+    {
+      "id": "5a5a3ce35c17703f7934de00",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "published": "2026-12-28T13:00:00+00:00",
+      "topic": "Products & tools",
+      "summary": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\nI never want to look directly into my email inbox ever again."
+    },
+    {
+      "id": "9cddf240f6998b29f6b7a19d",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "published": "2026-12-28T12:30:00+00:00",
+      "topic": "Models & research",
+      "summary": "AI writing is everywhere: on\nfanfiction websites\nand the\nopinion pages of major newspapers\n, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models."
+    },
+    {
+      "id": "7998aa4757501d6d13b41d59",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "published": "2026-12-28T12:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even…"
+    },
+    {
+      "id": "018aafb49a16e42e3851c205",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T08:55:00+00:00",
+      "topic": "Models & research",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
       "id": "5677e413727ce4aacd08270a",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -25,7 +79,7 @@
       "source": "TechCrunch",
       "published": "2026-12-26T21:30:32+00:00",
       "topic": "Business",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
     },
     {
       "id": "4323d7f063e522b22042066d",
@@ -2645,78 +2699,24 @@
       "published": "2026-11-27T14:00:00+00:00",
       "topic": "Products & tools",
       "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge\nAside from\ndealing with my calendar\n, there's one thing I want AI to do: tell me if I'm about to miss the bus."
-    },
-    {
-      "id": "979e22972f743c1451fecf67",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch",
-      "published": "2026-11-26T20:03:54+00:00",
-      "topic": "Hardware",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China."
-    },
-    {
-      "id": "b81da0547893b26212f11b72",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "published": "2026-11-26T16:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time."
-    },
-    {
-      "id": "e51b021662e92d608165a6d2",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "source": "The Verge",
-      "published": "2026-11-26T09:54:40+00:00",
-      "topic": "AI overview",
-      "summary": "A coalition of\n42 state attorneys general\nis\ntrying to prevent\nCharacter.AI from\nselling off user data\nas it navigates Chapter 11 bankruptcy proceedings. In a\ndeluge\nof\nnearly\nidentical\npress\nreleases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S."
-    },
-    {
-      "id": "c91a30b4e6522b01bf534e47",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "source": "The Verge",
-      "published": "2026-11-25T21:51:26+00:00",
-      "topic": "AI overview",
-      "summary": "Last year,\nGoogle filed a patent\nfor a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to…"
-    },
-    {
-      "id": "fb19c642f1b7558434080e89",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch",
-      "published": "2026-11-25T20:03:27+00:00",
-      "topic": "Products & tools",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-    },
-    {
-      "id": "b4fddd7d3c17c325b4153d7a",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch",
-      "published": "2026-11-25T19:44:24+00:00",
-      "topic": "Models & research",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-28T10:49:45.761854+00:00",
+      "checked": "2026-12-28T21:20:47.076355+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-28T10:49:45.761854+00:00",
+      "checked": "2026-12-28T21:20:47.076355+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-28T10:49:45.761854+00:00",
+      "checked": "2026-12-28T21:20:47.076355+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-28T10:49:45.761854+00:00"
+  "updated": "2026-12-28T21:20:47.076355+00:00"
 }
