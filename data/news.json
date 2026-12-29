@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "410813efb31a7a331ce8237f",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "published": "2026-12-29T13:57:14+00:00",
+      "topic": "Models & research",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including\nVerge\neditor Tom Warren) as of December 26th,\nSony's updated privacy policy\nallows it to use…"
+    },
+    {
+      "id": "b693adb911cd1e4fee1bf142",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "topic": "Models & research",
+      "summary": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\nClaude's version of Google Docs makes perfect sense."
+    },
+    {
+      "id": "4ba18e54e15e3f2b188d6729",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "published": "2026-12-29T13:00:00+00:00",
+      "topic": "Policy & safety",
+      "summary": "The election was dominated by messaging about accountability and affordability, some of which was\nconnected to fears\nabout AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at…"
+    },
+    {
+      "id": "5f7be6b405c87c77a556d0be",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "published": "2026-12-29T11:11:29+00:00",
+      "topic": "Models & research",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described\nthe inspection feature as \"spyware.\"\nThe undisclosed\n\"Umber Finch\" module\nwas uncovered by Chinese developer\nWildVariable\n, who found that it performed 153 native system queries about…"
+    },
+    {
       "id": "107c36ddee9dc6cb57204274",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
@@ -2663,60 +2699,24 @@
       "published": "2026-11-30T10:00:00+00:00",
       "topic": "AI overview",
       "summary": "What Kim didn’t do was check whether the concepts could be straightforwardly expressed in words. In fact, she didn’t use words to teach the human players at all."
-    },
-    {
-      "id": "112d25bcea387f34c2a0cd51",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "source": "TechCrunch",
-      "published": "2026-11-29T21:29:31+00:00",
-      "topic": "AI overview",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
-    },
-    {
-      "id": "61ee60a9181a882f7878c160",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "published": "2026-11-28T20:45:00+00:00",
-      "topic": "Models & research",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-    },
-    {
-      "id": "c4b167f7f806b55c9bd1c606",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch",
-      "published": "2026-11-28T17:46:47+00:00",
-      "topic": "AI overview",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-    },
-    {
-      "id": "86dc88a31c8f86eeefb956f0",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch",
-      "published": "2026-11-28T14:00:00+00:00",
-      "topic": "Models & research",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-29T04:32:43.762712+00:00",
+      "checked": "2026-12-29T15:36:23.131248+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-29T04:32:43.762712+00:00",
+      "checked": "2026-12-29T15:36:23.131248+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-29T04:32:43.762712+00:00",
+      "checked": "2026-12-29T15:36:23.131248+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-29T04:32:43.762712+00:00"
+  "updated": "2026-12-29T15:36:23.131248+00:00"
 }
