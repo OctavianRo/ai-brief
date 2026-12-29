@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "107c36ddee9dc6cb57204274",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T22:30:28+00:00",
+      "topic": "AI overview",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "id": "018aafb49a16e42e3851c205",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "published": "2026-12-28T21:27:00+00:00",
+      "topic": "Models & research",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
       "id": "54e26f838491972df5411dfa",
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -44,15 +62,6 @@
       "published": "2026-12-28T12:00:00+00:00",
       "topic": "Policy & safety",
       "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even…"
-    },
-    {
-      "id": "018aafb49a16e42e3851c205",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "source": "TechCrunch",
-      "published": "2026-12-28T08:55:00+00:00",
-      "topic": "Models & research",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
       "id": "5677e413727ce4aacd08270a",
@@ -2690,33 +2699,24 @@
       "published": "2026-11-28T14:00:00+00:00",
       "topic": "Models & research",
       "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-    },
-    {
-      "id": "1d140bb3b26b0663e87bbf53",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "source": "The Verge",
-      "published": "2026-11-27T14:00:00+00:00",
-      "topic": "Products & tools",
-      "summary": "Widgets, your way. | Photo: Allison Johnson / The Verge\nAside from\ndealing with my calendar\n, there's one thing I want AI to do: tell me if I'm about to miss the bus."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-28T21:20:47.076355+00:00",
+      "checked": "2026-12-29T04:32:43.762712+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-28T21:20:47.076355+00:00",
+      "checked": "2026-12-29T04:32:43.762712+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-28T21:20:47.076355+00:00",
+      "checked": "2026-12-29T04:32:43.762712+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-28T21:20:47.076355+00:00"
+  "updated": "2026-12-29T04:32:43.762712+00:00"
 }
