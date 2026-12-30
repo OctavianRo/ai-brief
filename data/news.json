@@ -1,6 +1,51 @@
 {
   "articles": [
     {
+      "id": "6786eb116754e9ca52901609",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "published": "2026-12-30T00:02:26+00:00",
+      "topic": "AI overview",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "id": "2db4cf3b9fa8c8377e1099a4",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T23:23:56+00:00",
+      "topic": "AI overview",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "id": "1e753c59111cefed5683a344",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "published": "2026-12-29T22:44:41+00:00",
+      "topic": "Business",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports\nThe New York Times\n. In a recording obtained by the paper, he said, \"We're such retards."
+    },
+    {
+      "id": "21022bb6a336fa501dc3e5e0",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T16:05:00+00:00",
+      "topic": "Business",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
+    },
+    {
+      "id": "9029bbdd3760f7fef05a30e1",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "published": "2026-12-29T15:45:00+00:00",
+      "topic": "AI overview",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
+    },
+    {
       "id": "410813efb31a7a331ce8237f",
       "title": "PlayStation has been training AI on your personal data for months",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
@@ -2654,69 +2699,24 @@
       "published": "2026-11-30T15:03:11+00:00",
       "topic": "Hardware",
       "summary": "Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The compliance exec will report to both the CEO and the board of directors, while the other two report to the CEO, who\nstill has questions to answer\nabout everything that's happened so far with his own…"
-    },
-    {
-      "id": "5b43472e4ef28bd1dec53186",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T14:23:06+00:00",
-      "topic": "Business",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts."
-    },
-    {
-      "id": "6855631a00d3def1ffe722a5",
-      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "source": "TechCrunch",
-      "published": "2026-11-30T13:47:50+00:00",
-      "topic": "Products & tools",
-      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools."
-    },
-    {
-      "id": "137e9670a5492dbfd88e8d60",
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "The Verge",
-      "published": "2026-11-30T13:14:30+00:00",
-      "topic": "Products & tools",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The\nQuick Docs, Quick Sheets, and Quick Slides\ntools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, in…"
-    },
-    {
-      "id": "c97f1e77f5d35fce033c1c88",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-30T13:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza’s Robotics and Perception Group\nbuilt Swift, an AI drone that beat world-champion human pilots\n."
-    },
-    {
-      "id": "1e1c1c1b691a0f0db596d04c",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "source": "MIT Technology Review",
-      "published": "2026-11-30T10:00:00+00:00",
-      "topic": "AI overview",
-      "summary": "What Kim didn’t do was check whether the concepts could be straightforwardly expressed in words. In fact, she didn’t use words to teach the human players at all."
     }
   ],
   "sources": [
     {
       "source": "TechCrunch",
-      "checked": "2026-12-29T15:36:23.131248+00:00",
+      "checked": "2026-12-30T00:05:07.791088+00:00",
       "error": null
     },
     {
       "source": "The Verge",
-      "checked": "2026-12-29T15:36:23.131248+00:00",
+      "checked": "2026-12-30T00:05:07.791088+00:00",
       "error": null
     },
     {
       "source": "MIT Technology Review",
-      "checked": "2026-12-29T15:36:23.131248+00:00",
+      "checked": "2026-12-30T00:05:07.791088+00:00",
       "error": null
     }
   ],
-  "updated": "2026-12-29T15:36:23.131248+00:00"
+  "updated": "2026-12-30T00:05:07.791088+00:00"
 }
